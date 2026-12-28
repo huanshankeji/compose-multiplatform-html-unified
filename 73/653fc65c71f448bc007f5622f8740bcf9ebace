@@ -1,0 +1,19 @@
+.github/workflows/site-gh-pages.yml
+  s_3d84e1e58fea3e::t_e070ab9343c81e 11-22
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "73653fc65c71f448bc007f5622f8740bcf9ebace",
+  "prompts": {},
+  "sessions": {
+    "s_3d84e1e58fea3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac6b-8a50-75f3-b83e-98124315f039",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  }
+}
