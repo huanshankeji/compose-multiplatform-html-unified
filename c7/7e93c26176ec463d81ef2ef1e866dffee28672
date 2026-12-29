@@ -1,0 +1,24 @@
+.github/workflows/api-dump.yml
+  s_be67090c607641::t_7e6adb55a6c583 5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "c77e93c26176ec463d81ef2ef1e866dffee28672",
+  "prompts": {},
+  "humans": {
+    "h_6630c9ca8bc8dc": {
+      "author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  },
+  "sessions": {
+    "s_be67090c607641": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2bcd2-0470-7b41-a1f4-22a7d9cb2c16",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  }
+}
