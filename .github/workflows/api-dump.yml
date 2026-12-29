@@ -2,6 +2,7 @@
 name: Update Kotlin ABI snapshots
 
 on:
+  # Use this workflow primarily when you don't have a Mac to regenerate ABI snapshots locally.
   # Run manually from the Actions tab on a trusted branch. Gradle receives GitHub Packages credentials.
   workflow_dispatch:
 
