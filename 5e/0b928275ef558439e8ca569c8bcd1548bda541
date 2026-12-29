@@ -1,0 +1,19 @@
+gradle/classpath-bootstrap.gradle.kts
+  s_3d84e1e58fea3e::t_51b6d356a7d2b3 14-15,17-19,21-23,40
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5e0b928275ef558439e8ca569c8bcd1548bda541",
+  "prompts": {},
+  "sessions": {
+    "s_3d84e1e58fea3e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2ac6b-8a50-75f3-b83e-98124315f039",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Yongshun Ye <shreckye@gmail.com>"
+    }
+  }
+}
